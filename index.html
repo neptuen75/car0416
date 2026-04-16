@@ -505,6 +505,8 @@ function submitAndSave() {
     toast('❌ 등록은 완료됐지만 Sheets 저장 실패: ' + err, true);
   });
 }
+
+function resetForm() {
   editIdx = -1;
   ['fDate','fMgr','fSite','fLoc','fPallet','fVeh','fNote'].forEach(function(id){ document.getElementById(id).value = ''; });
   document.getElementById('fVtype').value = '선택';
